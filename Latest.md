@@ -1,25 +1,25 @@
 # Latest Autobuilds
 
-[linux64-gpl-8.1-blackbeard-nvcc](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-26-13-40/ffmpeg-n8.1.2-31-g8c9502e9b0-linux64-gpl-8.1-blackbeard-nvcc.tar.xz)
+[linux64-gpl-8.1-blackbeard-nvcc](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-27-14-56/ffmpeg-n8.1.2-31-g8c9502e9b0-linux64-gpl-8.1-blackbeard-nvcc.tar.xz)
 
-[linux64-gpl-blackbeard-nvcc](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-26-13-40/ffmpeg-N-125773-g7002e01c19-linux64-gpl-blackbeard-nvcc.tar.xz)
+[linux64-gpl-blackbeard-nvcc](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-27-14-56/ffmpeg-N-125781-gacf6b520c1-linux64-gpl-blackbeard-nvcc.tar.xz)
 
-[linux64-gpl-shared-8.1-blackbeard-nvcc-legacy](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-26-13-40/ffmpeg-n8.1.2-31-g8c9502e9b0-linux64-gpl-shared-8.1-blackbeard-nvcc-legacy.tar.xz)
+[linux64-gpl-shared-8.1-blackbeard-nvcc-legacy](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-27-14-56/ffmpeg-n8.1.2-31-g8c9502e9b0-linux64-gpl-shared-8.1-blackbeard-nvcc-legacy.tar.xz)
 
-[linux64-gpl-shared-8.1-blackbeard-nvcc](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-26-13-40/ffmpeg-n8.1.2-31-g8c9502e9b0-linux64-gpl-shared-8.1-blackbeard-nvcc.tar.xz)
+[linux64-gpl-shared-8.1-blackbeard-nvcc](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-27-14-56/ffmpeg-n8.1.2-31-g8c9502e9b0-linux64-gpl-shared-8.1-blackbeard-nvcc.tar.xz)
 
-[linuxarm64-gpl-8.1-blackbeard-nvcc](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-26-13-40/ffmpeg-n8.1.2-31-g8c9502e9b0-linuxarm64-gpl-8.1-blackbeard-nvcc.tar.xz)
+[linuxarm64-gpl-8.1-blackbeard-nvcc](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-27-14-56/ffmpeg-n8.1.2-31-g8c9502e9b0-linuxarm64-gpl-8.1-blackbeard-nvcc.tar.xz)
 
-[linuxarm64-gpl-blackbeard-nvcc](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-26-13-40/ffmpeg-N-125773-g7002e01c19-linuxarm64-gpl-blackbeard-nvcc.tar.xz)
+[linuxarm64-gpl-blackbeard-nvcc](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-27-14-56/ffmpeg-N-125781-gacf6b520c1-linuxarm64-gpl-blackbeard-nvcc.tar.xz)
 
-[linuxarm64-gpl-shared-8.1-blackbeard-nvcc-legacy](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-26-13-40/ffmpeg-n8.1.2-31-g8c9502e9b0-linuxarm64-gpl-shared-8.1-blackbeard-nvcc-legacy.tar.xz)
+[linuxarm64-gpl-shared-8.1-blackbeard-nvcc-legacy](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-27-14-56/ffmpeg-n8.1.2-31-g8c9502e9b0-linuxarm64-gpl-shared-8.1-blackbeard-nvcc-legacy.tar.xz)
 
-[linuxarm64-gpl-shared-8.1-blackbeard-nvcc](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-26-13-40/ffmpeg-n8.1.2-31-g8c9502e9b0-linuxarm64-gpl-shared-8.1-blackbeard-nvcc.tar.xz)
+[linuxarm64-gpl-shared-8.1-blackbeard-nvcc](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-27-14-56/ffmpeg-n8.1.2-31-g8c9502e9b0-linuxarm64-gpl-shared-8.1-blackbeard-nvcc.tar.xz)
 
-[win64-gpl-8.1-blackbeard-nvcc](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-26-13-40/ffmpeg-n8.1.2-31-g8c9502e9b0-win64-gpl-8.1-blackbeard-nvcc.zip)
+[win64-gpl-8.1-blackbeard-nvcc](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-27-14-56/ffmpeg-n8.1.2-31-g8c9502e9b0-win64-gpl-8.1-blackbeard-nvcc.zip)
 
-[win64-gpl-blackbeard-nvcc](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-26-13-40/ffmpeg-N-125773-g7002e01c19-win64-gpl-blackbeard-nvcc.zip)
+[win64-gpl-blackbeard-nvcc](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-27-14-56/ffmpeg-N-125781-gacf6b520c1-win64-gpl-blackbeard-nvcc.zip)
 
-[win64-gpl-shared-8.1-blackbeard-nvcc-legacy](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-26-13-40/ffmpeg-n8.1.2-31-g8c9502e9b0-win64-gpl-shared-8.1-blackbeard-nvcc-legacy.zip)
+[win64-gpl-shared-8.1-blackbeard-nvcc-legacy](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-27-14-56/ffmpeg-n8.1.2-31-g8c9502e9b0-win64-gpl-shared-8.1-blackbeard-nvcc-legacy.zip)
 
-[win64-gpl-shared-8.1-blackbeard-nvcc](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-26-13-40/ffmpeg-n8.1.2-31-g8c9502e9b0-win64-gpl-shared-8.1-blackbeard-nvcc.zip)
+[win64-gpl-shared-8.1-blackbeard-nvcc](https://github.com/blackbeard-rocks/ffmpeg/releases/download/autobuild-2026-07-27-14-56/ffmpeg-n8.1.2-31-g8c9502e9b0-win64-gpl-shared-8.1-blackbeard-nvcc.zip)
